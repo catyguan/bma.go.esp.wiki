@@ -11,7 +11,7 @@ http://golang.org/doc/install
 
 ## 安装
 
-当前版本：1111
+当前版本：flServer-1.0.0
 
 * 建立应用目录，如 /data/webapps/flServer
 * 建立源代码目录，如 /xxxx/
@@ -41,6 +41,9 @@ http://golang.org/doc/install
 	}
 }
 </pre>
+* httpPoint.Port 服务端口
+* service.Key 认证KEY，用于生成请求签名，随意填写即可
+* service.FL 本地FileLoader配置，具体请查阅[FileLoader说明](fileloader_help)
 
 ## 启动
 * ./flServer > flServer.log &
