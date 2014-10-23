@@ -33,6 +33,7 @@ http://golang.org/doc/install
 		"Port" : "1085"
 	},
 	"service" : {
+		"AdminIp" : "127.0.0.1",
 		"Key" : "123456",
 		"FL" : {
 			"Type" : "file",
@@ -42,6 +43,7 @@ http://golang.org/doc/install
 }
 </pre>
 * httpPoint.Port 服务端口
+* adminIp 管理IPY，用于检验请求签名的生成权限
 * service.Key 认证KEY，用于生成请求签名，随意填写即可
 * service.FL 本地FileLoader配置，具体请查阅[FileLoader说明](fileloader_help)
 
@@ -51,3 +53,15 @@ http://golang.org/doc/install
 ## 关闭
 
 * kill xxxx
+
+### 获取访问code
+
+http://xxxxx/query?i={IP}&m={ModuleName}
+
+生成具体的FileLoader访问URL
+
+### 资源定位规则
+
+参数m,f,v => m:v/f
+
+如果v(Version)为空，则为default
