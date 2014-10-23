@@ -1,3 +1,3 @@
 # GoLua
 ## FileLoaderServer
-[flServer安装](asd)
+[flServer安装](flserver_install)
