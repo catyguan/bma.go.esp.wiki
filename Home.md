@@ -9,3 +9,5 @@
 
 [GoLua 语言](golua_lang)
 
+[GoLua 模块扩展——Go模块](golua_go_module)
+
