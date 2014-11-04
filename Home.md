@@ -15,3 +15,7 @@
 [GoLua 模块扩展——Go模块](golua_go_module)
 
 ## GoLua Framework
+
+[GLF 命名规范](glf_name)
+
+[GLF 脚本模块目录结构](glf_script_dir)
