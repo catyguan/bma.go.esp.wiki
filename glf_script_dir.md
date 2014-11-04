@@ -3,13 +3,16 @@
 <pre>
 [root]
   httpmain.go
-  startup.lua
-  testcast.lua
+  startup.lua  
   [http]
     xxxx.lua
     xxxx.css
   [service]
     xxxx.lua
+  [testcase]
+    xxxx.lua
+  [test]
+    maintest.lua
   [docs]
     README.txt
 </pre>
