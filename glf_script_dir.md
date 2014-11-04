@@ -10,7 +10,7 @@
   [service]
     xxxx.lua
   [testcase]
-    xxxx.lua
+    xxxxTC.lua
   [test]
     maintest.lua
   [docs]
