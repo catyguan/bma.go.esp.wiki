@@ -21,7 +21,7 @@ Actions : [
    {
      Id:string
      Title : string
-     Type : enum<"api", "ui">
+     Type : enum["api", "ui"]
      Params : string 调用API时候的数据
      UIN : string UI的名称
    }
