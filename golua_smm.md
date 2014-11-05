@@ -1,4 +1,6 @@
-# GoLua SMM说明（GoLua服务及模块管理）
+# GoLua SMM说明
+
+GoLua服务及模块管理
 
 ## SMM定义
 
