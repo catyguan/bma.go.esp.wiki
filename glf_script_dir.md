@@ -13,7 +13,7 @@
     xxxx.lua
     xxxx.class.lua
   [testcase]
-    xxxxTC.lua
+    xxxx.tc.lua
   [test]
     maintest.lua
   [docs]
