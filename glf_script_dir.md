@@ -8,6 +8,7 @@
     xxxx.gl.lua
     xxxx.view.htm
     xxxx.class.lua
+  [http.res]
     xxxx.css
   [service]
     xxxx.lua
