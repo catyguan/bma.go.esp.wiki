@@ -5,10 +5,13 @@
   httpmain.go
   startup.lua  
   [http]
-    xxxx.lua
+    xxxx.gl.lua
+    xxxx.view.htm
+    xxxx.class.lua
     xxxx.css
   [service]
     xxxx.lua
+    xxxx.class.lua
   [testcase]
     xxxxTC.lua
   [test]
