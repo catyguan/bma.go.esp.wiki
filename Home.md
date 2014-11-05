@@ -14,7 +14,7 @@
 
 [GoLua 模块扩展——Go模块](golua_go_module)
 
-[GoLua SMM说明](glf_smm)
+[GoLua SMM说明](golua_smm)
 
 ## GoLua Framework
 
