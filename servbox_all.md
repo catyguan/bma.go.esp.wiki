@@ -59,7 +59,8 @@ http://golang.org/doc/install
 
 原子服务程序的main.go中(范例，app/esp4s/main.go)
 <pre>
-boxc := servbox.NewClient("servboxClient", fmt.Sprintf("%d", time.Now().Unix()), goservice.Serve)	boxc.Add("test")
+boxc := servbox.NewClient("servboxClient", fmt.Sprintf("%d", time.Now().Unix()), goservice.Serve)
+boxc.Add("test")
 boxc.Add("serviceCall")
 boot.AddService(boxc)
 </pre>
