@@ -21,7 +21,7 @@ http://golang.org/doc/install
 
 ## 安装
 
-当前版本：servbox-1.0.1
+当前版本：servbox-1.0.2
 
 * 建立应用目录，如 /data/webapps/servbox
 * 建立源代码目录，如 /xxxx/
