@@ -16,14 +16,34 @@ gomf.render(scriptName:string , viewData:map[string,?], fileName:string) : void
 
 ### GOM
 
-GOM:Kind : string = "GOM"
+GOM.Kind : string = "GOM"
 
-GOM:Items : map[string, Item]
+GOM.Items : map[string, Item]
 
-GOM:GetItem(path:string) : Item
+GOM.GetItem(path:string) : Item
 
-GOM:GetValue(path:string) : ?
+GOM.GetValue(path:string) : ?
 
-GOM:GetStruct(name:string) : Struct
+GOM.GetStruct(name:string) : Struct
 
+GOM.GetService(name:string) : Service
 
+GOM.GetObject(name:string) : Object
+
+### Annotations
+
+Annotations.All : list[{name:string,value:?}]
+
+Annotations.Get(name:string) : ?
+
+Annotations.List(name:string) : list[?]
+
+### Item
+
+Item.Annotation(name:string) : ?
+
+Item.Annotations : Annotations
+
+Item.Kind : string = "Item"
+
+Item.Value : ?
