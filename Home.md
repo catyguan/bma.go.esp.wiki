@@ -20,9 +20,13 @@
 
 [GoLua SMM说明](golua_smm)
 
-## GoLua Framework
+## GoLua App Framework
 
 [GLF 命名规范](glf_name)
 
 [GLF 脚本模块目录结构](glf_script_dir)
+
+## GOM 建模
+
+[GOM说明](gom_readme)
 
