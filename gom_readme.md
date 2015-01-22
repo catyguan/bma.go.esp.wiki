@@ -47,3 +47,28 @@ Item.Annotations : Annotations
 Item.Kind : string = "Item"
 
 Item.Value : ?
+
+### Struct
+
+Struct.Annotation(name:string) : ?
+
+Struct.Annotations : Annotations
+
+Struct.Kind : string = "Struct"
+
+Struct.Name : string
+
+Struct.Fields : list[Field]
+
+Struct.Field(name:string) : Field
+
+### Field
+
+Field.Annotation(name:string) : ?
+
+Field.Annotations : Annotations
+
+Field.Kind : string = "Field"
+
+Field.Name : string
+
