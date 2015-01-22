@@ -72,3 +72,6 @@ Field.Kind : string = "Field"
 
 Field.Name : string
 
+Field.Type : string
+
+Field.TypeObject : Type
