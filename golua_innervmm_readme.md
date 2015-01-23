@@ -60,7 +60,38 @@ go.annoGet(v:?, name:string) : string
 
 go.annoList(v:?, name:string) list[string]
 
+go.annoAll(v:?) map[string,?]
+
+
+
 # Mutex, RWMutex Object
+
+Mutex is ClosableObject
+
+Mutex.Lock() : void
+
+Mutex.Unlock() : void
+
+Mutex.Sync(f:Func, ...) : ...
+
+RWMutex is ClosableObject
+
+RWMutex.Lock() : void -- write lock
+
+RWMutex.Unlock() : void -- write unlock
+
+RWMutex.Sync(f:Func, ...) : ... -- write sync
+
+RWMutex.RLocker() : ReadLocker
+
+ReadLocker is ClosableObject
+
+ReadLocker.Lock() : void
+
+ReadLocker.Unlock() : void
+
+ReadLocker.Sync(f:Func, ...) : ...
+
 # Timer
 # Ticker
 
