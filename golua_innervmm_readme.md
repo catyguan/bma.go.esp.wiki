@@ -172,6 +172,18 @@ filepath.rel(basepath:string, targpath:string) : (relName:string, calRel:bool)
 
 filepath.changeExt(fn:string, ext:string) : string
 
+# OS
+
+os.mkdir(dir:string, all:bool=false) : bool
+
+os.delete(name:string, all:bool=false) : bool
+
+os.rename(name:string, newName:string) : bool
+
+os.createFile(name:string) : File
+
+os.openFile(name:string) : File
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
@@ -254,5 +266,25 @@ Duration.Hours|Minutes|Nanoseconds|Seconds() : int
 
 Duration.String() : string
 
+# File Object
 
+File is ClosableObject
+
+File.Read(n:int) : Bytes
+
+File.ReadAll() : Bytes
+
+File.Write(bs:BytesLike) : int
+
+File.Close() : void
+
+# Bytes Object
+
+BytesLike - []byte, string ,BytesObject
+
+Bytes.Length : int
+
+Bytes.Size|Len() : int
+
+Bytes.String() : string
 
