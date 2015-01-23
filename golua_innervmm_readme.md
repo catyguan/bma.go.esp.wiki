@@ -92,12 +92,12 @@ ReadLocker.Unlock() : void
 
 ReadLocker.Sync(f:Func, ...) : ...
 
-# Timer
+# Timer Object
 
 Timer.Reset(timeMS:int) : void
 
 Timer.Stop() : void
 
-# Ticker
+# Ticker Object
 
 Ticker.Stop() : void
