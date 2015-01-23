@@ -86,6 +86,38 @@ table.newArray(...) : list[?]
 
 table.sort(table:list[?], f:Func(v1, v2): isLess:bool) : list[?]
 
+# Strings
+
+strings.contains(s:string, substr:string) : bool
+
+strings.hasPrefix(s:string, prefix:string) : bool
+
+strings.hasSuffix(s:string, ss:string) : bool
+
+strings.index(s:string, sep:string) : int
+
+strings.lastIndex(s:string, sep:string) : int
+
+strings.replace(s:string, old:string, new:string string, n:int=-1) : string
+
+strings.split(s:string, sep:string, n:int=-1) : list[string]
+
+strings.toLower(s:string) : string
+
+strings.toUpper(s:string) : string
+
+strings.trim(s:string, cutset:string="") : string
+
+strings.trimLeft(s:string, cutset:string]) : string
+
+strings.trimRight(s:string, cutset:string) : string
+
+strings.trimPrefix(s:string, cutset:string) : string
+
+strings.trimSuffix(s:string, cutset:string) : string
+
+strings.substr(s:string , start:int=0 , length:int=-1) : string
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
