@@ -290,3 +290,41 @@ Bytes.Size|Len() : int
 
 Bytes.String() : string
 
+# ByteBuffer Object
+
+- go.new("ByteBuffer")
+
+ByteBuffer.Bytes() : Bytes
+
+ByteBuffer.Grow(n:int) : void
+
+ByteBuffer.Size|Len() : int
+
+ByteBuffer.Next|Read(n:int) : Bytes
+
+ByteBuffer.ReadByte() : byte
+
+ByteBuffer.ReadRune() : int
+
+ByteBuffer.Reset() : void
+
+ByteBuffer.String() : string
+
+ByteBuffer.Truncate(n:int) : void
+
+ByteBuffer.UnreadByte() : void
+
+ByteBuffer.UnreadRune() : void
+
+ByteBuffer.Write(bs:BytesLike) : int
+
+ByteBuffer.WriteByte(b:byte) : int
+
+ByteBuffer.WriteRune(b:int) : int
+
+
+
+
+
+
+
