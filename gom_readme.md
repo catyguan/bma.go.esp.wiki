@@ -91,3 +91,63 @@ Field.Name : string
 Field.Type : string
 
 Field.TypeObject : Type
+
+### Service
+
+Service.Annotation(name:string) : ?
+
+Service.Annotations : Annotations
+
+Service.Name : string
+
+Service.Kind : string = "Service"
+
+Service.Methods : list[Method]
+
+Service.GetMethod(name:string) : Method
+
+### Method
+
+Method.Annotation(name:string) : ?
+
+Method.Annotations : Annotations
+
+Method.Name : string
+
+Method.Kind : string = "Method"
+
+Method.Return : Type
+
+Method.Params : list[MethodParam]
+
+Method.GetParam(name:string) : MethodParam
+
+### MethodParam
+
+MethodParam.Annotation(name:string) : ?
+
+MethodParam.Annotations : Annotations
+
+MethodParam.Name : string
+
+MethodParam.Kind : string = "Param"
+
+MethodParam.Type : Type
+
+### Object
+
+Object.Annotation(name:string) : ?
+
+Object.Annotations : Annotations
+
+Object.Name : string
+
+Object.Kind : string = "Object"
+
+Object.Fields : list[Field]
+
+Object.Methods : list[Method]
+
+Object.GetField(name : string) : Field
+
+Object.GetMethod(name : string) : Method
