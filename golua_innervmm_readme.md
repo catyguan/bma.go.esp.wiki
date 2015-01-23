@@ -62,7 +62,29 @@ go.annoList(v:?, name:string) list[string]
 
 go.annoAll(v:?) map[string,?]
 
+# Types
 
+types.name(v:?, extInfo:bool=false) : (typeName:string, ext:String) -- query v's type name
+
+types.int32|int64|float|string|bool(v:?, def:?)
+
+types.isEmpty(v:?) : bool
+
+# Table
+
+table.clone(v:?) : ?
+
+table.concat(array:list[?], sep:string="",  start:int=0, end:int=len(array)) : string
+
+table.insert(array:list[?], pos:int=len(array), value:?) : void
+
+table.remove(table:map|list, pos:int|string)
+
+table.sub(table:list[?] , start:int=0, length:int=-1) : list[?]
+
+table.newArray(...) : list[?]
+
+table.sort(table:list[?], f:Func(v1, v2): isLess:bool) : list[?]
 
 # Mutex, RWMutex Object
 
