@@ -48,6 +48,22 @@ Item.Kind : string = "Item"
 
 Item.Value : ?
 
+### Type
+
+Type.Name : string
+
+Type.Kind : string = "Type"
+
+Type.String : string
+
+Type.InnerType : Type
+
+Type.InnerType1 : Type
+
+Type.InnerType2 : Type
+
+Type.InnerTypes : list[Type]
+
 ### Struct
 
 Struct.Annotation(name:string) : ?
