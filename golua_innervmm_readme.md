@@ -126,6 +126,8 @@ strings.parsef(fmtStr:string , ... ) : string
 
 strings.md5(s:string) : string
 
+strings.runeAt(s:string, pos:int) : int
+
 # Time
 
 time.parseDuration(s:string) : string
