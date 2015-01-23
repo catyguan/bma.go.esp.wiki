@@ -36,8 +36,31 @@ go.timer(timeMS:int, f : Func) : Timer
 
 go.ticker(timeMS:int, f : Func) : Ticker
 
+go.exec(scriptName:string , locals:map[string:?]=nil) : ...
+
+go.debug|info|warn(tag:string, fmtString:string, ....) : void
+
+go.setGlobal(name:string, v:?) : void
+
+go.getGlobal(name:string) : ?
+
+go.new(name:string) : Object -- create a go-level Object
+
+go.invoke(self:Object, f:Func, ...) : ...
+
+go.yield() : void
+
+go.lookup(name : string) : ... -- find a var on call stack and global
+
+go.breakpoint(name:string) : void -- for DEBUG, create a breakpoint
+
+go.annoHas(v:?, name:string) : bool -- check data annotations
+
+go.annoGet(v:?, name:string) : string
+
+go.annoList(v:?, name:string) list[string]
+
 # Mutex, RWMutex Object
 # Timer
 # Ticker
-
 
