@@ -138,6 +138,18 @@ time.parse(layout:string, value:string) Time
 
 time.unix(v:int64) Time
 
+# Config
+
+config.set(name:string, v:?)
+
+config.get(name:string) : ?
+
+config.query(name:string, defv:?) : ?
+
+config.parse(v:string) : string
+
+config.asTable(prexName:string) : table
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
