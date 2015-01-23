@@ -126,6 +126,18 @@ strings.parsef(fmtStr:string , ... ) : string
 
 strings.md5(s:string) : string
 
+# Time
+
+time.parseDuration(s:string) : string
+
+time.date(year:int, month:int, day:int, hour:int, min:int, sec int, loc:string="") : Time
+
+time.now() : Time
+
+time.parse(layout:string, value:string) Time
+
+time.unix(v:int64) Time
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
@@ -163,3 +175,51 @@ Timer.Stop() : void
 # Ticker Object
 
 Ticker.Stop() : void
+
+# Time Object
+
+Time.Year|YearDay|Month|Day|Weekday|Hour|Minute|Nanosecond|Second() : int
+
+Time.String() : string
+
+Time.ToMap() : map[string,?]
+
+Time.Clock() : (hour:int, min:int, sec:int)
+
+Time.Date() : (year:int, month:int, day:int)
+
+Time.Locate() : string
+
+Time.Add(du:DurationLike) : Time
+
+Time.AddDate(year:int, month:int, day:int) : Time
+
+Time.After|Before|Equals(tm:Time) : bool
+
+Time.Format(fmtStr:string) : string
+
+Time.In(loc:string) : Time
+
+Time.Local() : Time
+
+Time.Round(du:DurationLike) : Time
+
+Time.Sub(tm:Time) : Duration
+
+Time.Truncate(du:DurationLike) : Time
+
+Time.UTC() : Time
+
+Time.Unix() : int64
+
+# Duration Object
+
+DurationLike - string: 5s, int: millisecond, DurationObject
+
+Duration.Hours|Minutes|Nanoseconds|Seconds() : int
+
+Duration.String() : string
+
+
+
+
