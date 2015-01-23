@@ -150,6 +150,28 @@ config.parse(v:string) : string
 
 config.asTable(prexName:string) : table
 
+# Filepath
+
+filepath.base(s:string) : string
+
+filepath.clean(s:string) : string
+
+filepath.dir(s:string) : string
+
+filepath.ext(s:string) : string
+
+filepath.isAbs(s:string) : bool
+
+filepath.join(s:string ...) : string
+
+filepath.match(pattern:string, name:string) : bool
+
+filepath.abs(s:string) : (absName:string, canAbs:bool)
+
+filepath.rel(basepath:string, targpath:string) : (relName:string, calRel:bool)
+
+filepath.changeExt(fn:string, ext:string) : string
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
@@ -231,7 +253,6 @@ DurationLike - string: 5s, int: millisecond, DurationObject
 Duration.Hours|Minutes|Nanoseconds|Seconds() : int
 
 Duration.String() : string
-
 
 
 
