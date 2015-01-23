@@ -118,6 +118,14 @@ strings.trimSuffix(s:string, cutset:string) : string
 
 strings.substr(s:string , start:int=0 , length:int=-1) : string
 
+strings.format(s:string , ... ) : string
+
+strings.formata(fmtStr:string , array:list[?] ) : string
+
+strings.parsef(fmtStr:string , ... ) : string
+
+strings.md5(s:string) : string
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
