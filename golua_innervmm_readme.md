@@ -174,6 +174,10 @@ filepath.rel(basepath:string, targpath:string) : (relName:string, calRel:bool)
 
 filepath.changeExt(fn:string, ext:string) : string
 
+filepath.appWork(fn:string, create:bool=false) : string
+
+filepath.appTemp(fn:string="", create:bool=false) : string
+
 # OS
 
 os.mkdir(dir:string, all:bool=false) : bool
