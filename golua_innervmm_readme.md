@@ -190,6 +190,8 @@ os.createFile(name:string) : File
 
 os.openFile(name:string) : File
 
+os.fileExists(name:string) : bool
+
 # Mutex, RWMutex Object
 
 Mutex is ClosableObject
