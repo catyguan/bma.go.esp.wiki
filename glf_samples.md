@@ -1,3 +1,3 @@
 # GLF 范例
 
-[D](glf_sample_db)
+[DB操作范例](glf_sample_db)
