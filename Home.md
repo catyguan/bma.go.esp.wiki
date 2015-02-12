@@ -28,6 +28,8 @@
 
 [GLF 脚本模块目录结构](glf_script_dir)
 
+[GLF Step By Step](glf_step_by_step)
+
 ## GOM 建模
 
 [GOM说明](gom_readme)
