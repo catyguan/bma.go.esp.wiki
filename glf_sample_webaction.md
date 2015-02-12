@@ -101,3 +101,14 @@ return {
 <pre style="background-color: #EFEFEF">
 httpserv.render("_:http/sampleWebAction.view.html", {a=1, b=2})
 </pre>
+
+视图文件语法
+<pre>
+&lt;?=表达式?> 直接输出表达式值
+
+&lt;?golua
+代码块
+out(xxxx)
+....
+?> 执行代码块的内容, 其中使用内置函数out(...)输出内容
+</pre>
