@@ -28,7 +28,7 @@
 
 [GLF 脚本模块目录结构](glf_script_dir)
 
-[GLF Step By Step](glf_step_by_step)
+[GLF 范例](glf_samples)
 
 ## GOM 建模
 
